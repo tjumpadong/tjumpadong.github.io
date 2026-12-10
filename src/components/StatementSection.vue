@@ -3,13 +3,13 @@
     <div class="wrap stack-6">
       <p class="t-label">Summary</p>
       <p class="mo-wh__text">
-        Most of the work is invisible: a consent migration that made tracking accurate, a CI
-        pipeline that stopped failing, a page that loads faster. Ten years of making the parts
-        people never see <strong>reliable</strong>.
+        Production systems that scale: a consent migration that made tracking accurate,
+        onboarding flows that improved conversion, a CI pipeline that stopped failing, pages that
+        load faster. Ten years of making the parts people never see <strong>reliable</strong>.
       </p>
 
       <div class="grid">
-        <div class="span-6">
+        <div class="span-6 focus">
           <p class="t-label">Focus</p>
           <ul class="checks">
             <li>Consent management and compliance</li>
@@ -24,3 +24,9 @@
     </div>
   </section>
 </template>
+
+<style scoped>
+.focus .checks {
+  margin-top: var(--s-2);
+}
+</style>

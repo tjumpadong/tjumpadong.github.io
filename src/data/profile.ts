@@ -115,6 +115,7 @@ export const profile: Profile = {
       period: 'Sep 2022 - Jun 2026',
       highlights: [
         'Led the Consent management migration, improving compliance and tracking accuracy across high-traffic systems',
+        'Architected customer onboarding flows, improving conversion, compliance, and user experience across complex retry paths',
         'Improved LCP and Lighthouse scores by optimizing asset loading and removing render-blocking resources',
         'Stabilized CI pipelines and fixed event inconsistencies and session gaps in the analytics data',
         'Strengthened security with CSP best practices, migrated legacy systems to reduce technical debt, and acted as technical lead, mentoring engineers',

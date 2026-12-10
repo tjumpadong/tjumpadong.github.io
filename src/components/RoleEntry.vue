@@ -13,10 +13,16 @@ defineProps<{ role: Role }>()
       Technologies: {{ role.technologies.join(', ') }}
     </p>
   </div>
-  <div class="span-9 start-4">
+  <div class="span-9 start-4 role__detail">
     <p class="t-card">{{ role.title }}</p>
     <ul class="checks">
       <li v-for="highlight in role.highlights" :key="highlight">{{ highlight }}</li>
     </ul>
   </div>
 </template>
+
+<style scoped>
+.role__detail > .t-card + .checks {
+  margin-top: var(--s-3);
+}
+</style>
