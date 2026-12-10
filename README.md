@@ -1,7 +1,7 @@
 # tjumpadong.github.io
 
 Personal portfolio of Teerawit Jumpadong, a software engineer in Bangkok.
-One page: bio, selected work, experience, skills and contact.
+One page: bio, an interactive canvas chase, selected work, experience, skills and contact.
 
 Live: https://tjumpadong.github.io/
 
@@ -26,7 +26,7 @@ All copy and CV data live in `src/data/profile.ts`; the nav order is in `src/dat
 
 ## Structure
 
-- `src/components/` — nav, hero, summary, selected work, experience, skills, footer
+- `src/components/` — nav, hero, summary, interactive chase, selected work, experience, skills, footer
 - `src/style.css` — scrollspy underline, phone disclosure, print styles
 - `public/assets/` — design-kit CSS/JS, tool icons, résumé PDF
 - `public/404.html`, `robots.txt`, `sitemap.xml`
